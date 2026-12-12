@@ -9,6 +9,8 @@ cd "$(dirname "$0")"
 echo "source 'https://rubygems.org'" > Gemfile
 echo -n "gem 'iruby', " >> Gemfile
 curl https://rubygems.org/api/v1/gems/iruby.json | jq .version >> Gemfile
+# ffi-rzmq requires ostruct, which Ruby 4.0 no longer ships as a default gem
+echo "gem 'ostruct'" >> Gemfile
 
 # Regenerate Gemfile.lock
 export BUNDLE_FORCE_RUBY_PLATFORM=1

@@ -149,6 +149,16 @@
     };
     version = "3.2026.0414";
   };
+  ostruct = {
+    groups = [ "default" ];
+    platforms = [ ];
+    source = {
+      remotes = [ "https://rubygems.org" ];
+      sha256 = "04nrir9wdpc4izqwqbysxyly8y7hsfr4fsv69rw91lfi9d5fv8lm";
+      type = "gem";
+    };
+    version = "0.6.3";
+  };
   pp = {
     dependencies = [ "prettyprint" ];
     groups = [ "default" ];
